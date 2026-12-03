@@ -1,0 +1,17 @@
+{
+  "extDescription": {
+    "message": "Werkzeuge im Zen-/Arc-Stil für Chromium-Browser: Glassmorphism-UI, Befehlsleiste, optionale Startseite, Themes, YouTube & YouTube Music, Instagram-Timeline, 600-%-Lautstärkeregler, Host-gesperrte angeheftete Tabs, Notizen, Boosts & Dunkelmodus."
+  },
+  "cmdMenu": {
+    "message": "Windrad-Flow-Menü öffnen"
+  },
+  "cmdPalette": {
+    "message": "Befehlsleiste öffnen"
+  },
+  "cmdCopyUrl": {
+    "message": "Adresse der aktuellen Seite kopieren"
+  },
+  "cmdNote": {
+    "message": "Notiz zu dieser Seite"
+  }
+}

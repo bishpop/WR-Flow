@@ -1,0 +1,13 @@
+# Local / legacy files not part of the Chromium extension
+ANLEITUNG.txt
+errors.md
+script.js
+style.css
+
+# OS & packaging artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.zip
+*.crx
+*.pem

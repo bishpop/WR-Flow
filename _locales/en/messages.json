@@ -1,0 +1,17 @@
+{
+  "extDescription": {
+    "message": "Zen/Arc-style browser toolkit for Chromium: glassmorphism UI, command bar, optional start page, themes, YouTube & YouTube Music, Instagram timeline, 600% volume booster, host-locked pinned tabs, notes, boosts & dark mode."
+  },
+  "cmdMenu": {
+    "message": "Open the Windrad Flow menu"
+  },
+  "cmdPalette": {
+    "message": "Open the command bar"
+  },
+  "cmdCopyUrl": {
+    "message": "Copy the address of the current page"
+  },
+  "cmdNote": {
+    "message": "Note for this page"
+  }
+}
